@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "613541533691",
+    "project_id": "asistec2-15596",
+    "storage_bucket": "asistec2-15596.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613541533691:android:47ca55dcb16afcc036dd5e",
+        "android_client_info": {
+          "package_name": "com.example.asistec"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmybwUdzSS-VrnQh0ROpQYRyVxBJssc7g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

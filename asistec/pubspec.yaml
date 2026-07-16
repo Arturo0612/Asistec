@@ -1,0 +1,60 @@
+name: asistec
+description: "Aplicación para gestión de asistencia, tareas y recursos académicos."
+publish_to: 'none' # Evita que el proyecto se publique en pub.dev
+
+version: 1.0.0+1 # versión de la app
+
+environment:
+  sdk: ^3.10.8 # Versión mínima de Dart requerida
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # =========================
+  # UI / Diseño
+  # =========================
+  cupertino_icons: ^1.0.8 # Iconos estilo iOS
+
+  # =========================
+  # Localización / Fechas
+  # =========================
+  flutter_localizations:
+    sdk: flutter
+  intl: 0.20.2 # Formato de fechas, idiomas, etc.
+
+  # =========================
+  # QR / Escaneo
+  # =========================
+  qr_flutter: ^4.1.0 # Generar códigos QR
+  mobile_scanner: ^5.0.0 # Escanear códigos QR / códigos de barras
+
+  # =========================
+  # Firebase (Backend principal)
+  # =========================
+  firebase_core: ^4.5.0 # Inicialización de Firebase
+  firebase_auth: ^6.2.0 # Autenticación
+  cloud_firestore: ^6.1.3 # Base de datos en tiempo real
+  firebase_storage: ^13.3.0 # Subida y descarga de archivos
+
+  # =========================
+  # Componentes UI
+  # =========================
+  table_calendar: ^3.0.9
+  file_picker: ^11.0.2
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # =========================
+  # Assets (recursos locales)
+  # =========================
+  assets:
+    - assets/imagenes/logo2.png # Logo principal de la app
